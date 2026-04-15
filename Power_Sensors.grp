@@ -1,0 +1,23 @@
+{
+  "group_name": "Power_Sensors",
+  "description": "Battery, input voltage/current, temperature sensors",
+  "variables": [
+    "Input_Volt",
+    "Input_Curr",
+    "Batt_SoC",
+    "Batt_Temp",
+    "Batt_Volt",
+    "Batt_Curr",
+    "Temp_Ambient",
+    "Temp_Heatsink",
+    "Temp_PCB",
+    "Pressure_Pa",
+    "Humidity_Pct",
+    "IGBT_Temp_U",
+    "IGBT_Temp_V",
+    "IGBT_Temp_W",
+    "Fan_Speed_RPM",
+    "Fan_Enable",
+    "Thermal_Derating"
+  ]
+}

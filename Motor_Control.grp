@@ -1,0 +1,16 @@
+{
+  "group_name": "Motor_Control",
+  "description": "Motor speed, command, current, torque and efficiency",
+  "variables": [
+    "Mtr_Speed",
+    "Mtr_Cmd",
+    "Mtr_Current",
+    "Mtr_Torque",
+    "Mtr_Temp",
+    "Mtr_Enable",
+    "Mtr_Direction",
+    "Mtr_Speed_Flt",
+    "Mtr_Eff",
+    "Mtr_Fault_Code"
+  ]
+}

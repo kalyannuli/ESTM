@@ -1,0 +1,25 @@
+{
+  "group_name": "FOC_Inverter",
+  "description": "Field Oriented Control — phase currents, d/q axis, PWM",
+  "variables": [
+    "Vdc_Bus",
+    "Ia",
+    "Ib",
+    "Ic",
+    "Id",
+    "Iq",
+    "Vd",
+    "Vq",
+    "Flux_Est",
+    "Modulation_Idx",
+    "PWM_Ch0_Duty",
+    "PWM_Ch1_Duty",
+    "PWM_Ch2_Duty",
+    "PWM_Ch3_Duty",
+    "PWM_Freq_Hz",
+    "ADC_Ch0_V",
+    "ADC_Ch1_V",
+    "ADC_Ch2_V",
+    "ADC_Ch3_V"
+  ]
+}
